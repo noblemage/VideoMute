@@ -45,7 +45,7 @@ pip install -r requirements.txt
 5. Run the program silently:
 
 ```bash
-pythonw vidmute.py
+pythonw main.py
 ```
 
 > You will be prompted with a UAC dialogue as this script requires admin privileges for controlling camera devices.
