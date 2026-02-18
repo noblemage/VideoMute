@@ -3,8 +3,6 @@ VideoMute
 
 Conference Utility to take full control of your Camera & Microphone. Use hotkeys & glance at the current state by observing the tray icon. **The project is currently Windows Only.**
 
----
-
 ## Features
 
 - Lightweight, runs silently in the background.
@@ -22,8 +20,6 @@ Conference Utility to take full control of your Camera & Microphone. Use hotkeys
 - **Camera Only:** Camera icon 
 - **Microphone Active:** Microphone icon  
 - **Both Disabled:** Grayed out Recording Icon  
-
----
 
 ## Installation
 
@@ -83,8 +79,6 @@ pip install -r requirements.txt
 - comtypes
 - pycaw
 
----
-
 ## License
 
 This project is licensed under the **MIT License**. See LICENSE.txt for details.
@@ -97,10 +91,6 @@ This project is licensed under the **MIT License**. See LICENSE.txt for details.
 - [pycaw](https://github.com/AndreMiras/pycaw) for microphone control  
 - [keyboard](https://github.com/boppreh/keyboard) for hotkeys
 
----
-
 ## Contribution
 
 Contributions are welcome! If you find bugs or have suggestions, feel free to **open an issue** or submit a **pull request**.
-
----
