@@ -1,0 +1,5 @@
+comtypes==1.4.15
+keyboard==0.13.5
+pillow==12.1.1
+pycaw==20251023
+pystray==0.19.5
